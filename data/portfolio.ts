@@ -21,8 +21,9 @@ export const PROFILE = {
   subheadline:
     "Full-stack developer focused on backend systems, clean interfaces, and scalable applications.",
   status: "Open to opportunities",
-  githubUrl: "https://github.com/yourusername",
-  email: "you@example.com",
+  githubUrl: "https://github.com/SHAHZADMP",
+  linkedinUrl: "https://www.linkedin.com/in/shahzadmp",
+  email: "allushahzad9@gmail.com",
   about:
     "B.Tech AI & Data Science undergraduate passionate about building practical full-stack web applications, clean APIs, and intelligent software systems.",
 };
